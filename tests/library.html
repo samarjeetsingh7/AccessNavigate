@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Campus Library | AccessNavigate test page</title>
+  <link rel="stylesheet" href="../style.css">
+  <script src="library.js" defer></script>
+</head>
+<body>
+  <main>
+    <p class="tag">AccessNavigate / Test page</p>
+    <h1>Campus Library</h1>
+    <form role="search" aria-label="Library catalogue">
+      <label for="query">Search books</label>
+      <input id="query" type="search" autocomplete="off">
+      <button type="submit">Search</button>
+    </form>
+    <p id="notice" role="status">2 books</p>
+    <div id="results">
+      <article aria-labelledby="networks">
+        <h2 id="networks">Computer Networks</h2>
+        <div><button type="button">View details</button></div>
+      </article>
+      <article aria-labelledby="databases">
+        <h2 id="databases">Database Systems</h2>
+        <div><button type="button">View details</button></div>
+      </article>
+    </div>
+    <div hidden><button type="button">View details</button></div>
+    <section id="details" hidden aria-labelledby="title">
+      <h2 id="title" tabindex="-1"></h2>
+      <p id="summary"></p>
+    </section>
+    <div class="tools" role="group" aria-label="Test controls">
+      <button type="button" id="reverse">Reverse order</button>
+      <button type="button" id="replace">Replace first button</button>
+      <button type="button" id="reset">Reset page</button>
+    </div>
+  </main>
+</body>
+</html>
