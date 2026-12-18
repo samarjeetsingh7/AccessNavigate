@@ -1,11 +1,21 @@
 {
   "manifest_version": 3,
   "name": "AccessNavigate",
-  "version": "0.1.0",
+  "version": "0.1.2",
   "minimum_chrome_version": "116",
-  "description": "M0 setup for context-aware web navigation. Check the side panel and service worker.",
-  "permissions": ["sidePanel"],
-  "background": { "service_worker": "background.js" },
-  "action": { "default_title": "Open AccessNavigate" },
-  "side_panel": { "default_path": "panel/index.html" }
+  "description": "Check the active page title and DOM element count on demand.",
+  "permissions": [
+    "sidePanel",
+    "activeTab",
+    "scripting"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Open AccessNavigate"
+  },
+  "side_panel": {
+    "default_path": "panel/index.html"
+  }
 }
